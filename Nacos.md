@@ -49,7 +49,7 @@ Nacos 是 Dynamic Naming and Configuration Service 的首字母简称，一个�
 ## 1.4 远程调用
 
 远程调用基本流程：
-![远程调用步骤](https://github.com/user-attachments/assets/02ffbeba-d796-4e11-a8e4-30fb2537eb46)
+![远程调用基本流程](https://github.com/user-attachments/assets/42b7e1a6-1ea4-4c2d-8564-aba7273745e7)
 
 ## 1.5 负载均衡
 
